@@ -6,7 +6,9 @@ app.get('/',(req,res)=>{
 });
 
 app.get('/test',(req,res)=>{
-    res.send("Testing");
+    res.json({
+        message:"Testing"
+    });
 })
 
 app.listen(3000,()=>{
